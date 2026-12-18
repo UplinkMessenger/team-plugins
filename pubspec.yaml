@@ -1,0 +1,8 @@
+name: uplink_team_plugins
+publish_to: none
+environment:
+  sdk: ^3.11.0
+dependencies:
+  uplink_plugin_kit:
+    git:
+      url: https://github.com/UplinkMessenger/uplink-plugin-kit.git
