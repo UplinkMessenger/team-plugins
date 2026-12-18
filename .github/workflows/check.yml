@@ -10,6 +10,6 @@ jobs:
       - uses: dart-lang/setup-dart@2286a0c042b44434fe26d292bbce8d34f7ec662b
         with:
           sdk: stable
-      - run: dart pub get
+      - run: dart pub get --enforce-lockfile
       - run: dart analyze --fatal-infos
       - run: dart run tool/build.dart --check

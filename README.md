@@ -12,11 +12,13 @@ Edit each plugin’s `manifest.json` here. The neighboring `.uplinkplugin` file 
 
 ## Update a plugin
 
-1. Install Dart 3.11 or later and run `dart pub get`.
+1. Install Dart 3.11 or later and run `dart pub get --enforce-lockfile`.
 2. Edit the manifest, preserve its ID and increment its version. The three native entries select capabilities built into Uplink. Their names, minimum versions and core permissions are fixed by the host.
 3. Run `dart run tool/build.dart`, then `dart run tool/build.dart --check`. Commit the manifest and the generated file together. CI verifies both.
 4. Test in **Settings → Developer → Plugins in development**. Native entries require an approved installation before they can unlock a feature.
 5. Submit the new file through the [marketplace](https://uplinkmessenger.com/plugins/). Confirm publisher, support and icon details in the submission form. Signed approval applies to the exact bytes reviewed. Changing this repository does not change live listings.
+
+The lockfile records the SDK and dependency versions used to verify these packages. To adopt a new SDK, run `dart pub upgrade uplink_plugin_kit`, inspect the new versions, and repeat the build checks before committing the lockfile.
 
 The initial Drop, Share Location and Vault packages match their listed version 1.0.0 hashes. Power Typing preserves its original package. Personal Spaces 1.0.1 uses the portable SDK’s `spaces` module. It keeps its previous ID and separates its format from visual effects.
 
