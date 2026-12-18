@@ -1,6 +1,6 @@
 # Vault
 
-The Vault 1.0.0 marketplace package requests the native Uplink Vault feature in Uplink 0.14.5 or later. Marketplace ownership comes from the submitting account. The display name follows the store’s policy on reserved app names.
+The Vault 1.0.1 marketplace package requests the native Uplink Vault feature in Uplink 0.14.5 or later. Marketplace ownership comes from the submitting account. The display name follows the store’s policy on reserved app names.
 
 ## Installation and use
 
@@ -11,6 +11,8 @@ The Vault 1.0.0 marketplace package requests the native Uplink Vault feature in 
 5. Choose a recipient and a lifetime of ten minutes, one day or until revoked. One-time access is available for individual items. A one-time grant is spent on the first authorized request, even if the reply never arrives.
 6. Keep Vault open on the sharing device while the recipient unlocks the card. The recipient also needs the reviewed plugin. A collection includes all its current and future items, up to twelve.
 7. **Manage access** shows outstanding shares. Revoke each applicable grant, including any collection containing the item. Change the underlying password to invalidate copies someone already has.
+
+The safe button and unlock improvements ship in Uplink. Where available, **Send anyway** places the selected value in normal chat history, which may be unencrypted. Vault cannot revoke these messages.
 
 ## Maintaining the listing
 
