@@ -1,15 +1,26 @@
-name: Check plugin packages
-on: [push, pull_request]
+name: Team plugins
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
 permissions:
   contents: read
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   packages:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
       - uses: dart-lang/setup-dart@2286a0c042b44434fe26d292bbce8d34f7ec662b
         with:
           sdk: stable
       - run: dart pub get --enforce-lockfile
       - run: dart analyze --fatal-infos
-      - run: dart run tool/build.dart --check
+      - name: Validate all published manifests against their source
+        run: dart run tool/build.dart --check
