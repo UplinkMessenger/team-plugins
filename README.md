@@ -1,5 +1,7 @@
 [![Uplink team plugins · View the latest CI results](https://raw.githubusercontent.com/UplinkMessenger/Uplink/project-status/team-plugins.svg)](https://uplinkmessenger.com/tests/?repo=team-plugins)
 
+[![Team plugins CI](https://uplinkmessenger.com/ci-badges/team-plugins.svg)](https://github.com/UplinkMessenger/team-plugins/actions/workflows/check.yml?query=branch%3Amain)
+
 Install a team plugin from the [Uplink marketplace](https://uplinkmessenger.com/plugins/). Native features require an approved installation.
 
 **[Plugin guide](https://uplinkmessenger.com/docs/plugins/)  ·  [Testing](https://uplinkmessenger.com/docs/plugin-testing/)  ·  [Update a package](CONTRIBUTING.md)**
