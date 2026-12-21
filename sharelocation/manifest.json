@@ -5,7 +5,7 @@
   "version": "1.0.0",
   "minApp": "0.14.6",
   "developer": "matt",
-  "support": "https://github.com/UplinkMessenger/uplink-plugins/issues",
+  "support": "https://github.com/UplinkMessenger/plugins/issues",
   "tagline": "Send a pin or an area from a friend chat.",
   "description": "Tap the pin in a verified friend chat to send a one-time location, end-to-end encrypted. Enter coordinates, pick a point on a street map or request your current position once. Preview a pin or round it to a wider area. Loading tiles reveals the viewed area to OpenStreetMap. Both friends need the plugin enabled and Uplink open. Recent pins stay in memory for 15 minutes. Recipients can keep copies. No live tracking.",
   "hue": "mint",

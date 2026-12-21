@@ -22,4 +22,4 @@ The lockfile records the SDK and dependency versions used to verify these packag
 
 The initial Drop, Share Location and Vault packages match their listed version 1.0.0 hashes. Power Typing preserves its original package. Personal Spaces 1.0.1 uses the portable SDK’s `spaces` module. It keeps its previous ID and separates its format from visual effects.
 
-See the [plugin SDK guide](https://github.com/UplinkMessenger/Uplink/blob/main/docs/plugin-sdk.md) and [author kit](https://github.com/UplinkMessenger/uplink-plugin-kit).
+See the [plugin SDK guide](https://github.com/UplinkMessenger/Uplink/blob/main/docs/plugin-sdk.md) and [author kit](https://github.com/UplinkMessenger/plugin-kit).

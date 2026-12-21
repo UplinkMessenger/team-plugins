@@ -5,7 +5,7 @@
   "version": "1.0.0",
   "minApp": "0.14.6",
   "developer": "matt",
-  "support": "https://github.com/UplinkMessenger/uplink-plugins/issues",
+  "support": "https://github.com/UplinkMessenger/plugins/issues",
   "tagline": "Send files and clipboard text between devices.",
   "description": "Open Drop from Plugin settings or the attachment menu in a friend chat. Send clipboard text, links, photos and files end-to-end encrypted to your connected devices or a verified friend. Both sides need Drop enabled and open Uplink apps. Allow one clipboard request while the page is open, or send manually. Incoming items stay in memory for 15 minutes. Files are stored encrypted on the relay. Recipients can keep copies.",
   "hue": "blue",

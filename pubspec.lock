@@ -87,7 +87,7 @@ packages:
       path: "."
       ref: HEAD
       resolved-ref: "2142aa4b4821cccd79313cd181d0731b6ec339aa"
-      url: "https://github.com/UplinkMessenger/uplink-crypto.git"
+      url: "https://github.com/UplinkMessenger/crypto.git"
     source: git
     version: "0.13.59"
   uplink_plugin_kit:
@@ -95,8 +95,8 @@ packages:
     description:
       path: "."
       ref: HEAD
-      resolved-ref: "5e9c1c127eaf8dba8a112cea8fa906b8461debbd"
-      url: "https://github.com/UplinkMessenger/uplink-plugin-kit.git"
+      resolved-ref: "b02105c316e431304438f20dddd924044a8ce806"
+      url: "https://github.com/UplinkMessenger/plugin-kit.git"
     source: git
     version: "0.14.9"
   web:
