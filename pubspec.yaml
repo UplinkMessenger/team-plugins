@@ -6,3 +6,4 @@ dependencies:
   uplink_plugin_kit:
     git:
       url: https://github.com/UplinkMessenger/plugin-kit.git
+      ref: 06b4facbd2011b36fc9f24b58080bf283fc4e698

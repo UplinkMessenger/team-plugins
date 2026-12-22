@@ -9,6 +9,7 @@ Edit each plugin’s `manifest.json` here. The neighboring `.uplinkplugin` file 
 | [Vault](vault/manifest.json) | [Download](vault/vault.uplinkplugin) | Native vault |
 | [Power Typing](power-typing/manifest.json) | [Download](power-typing/power-typing.uplinkplugin) | Scoped composer effects |
 | [Personal Spaces](personal-spaces/manifest.json) | [Download](personal-spaces/personalspaces.uplinkplugin) | Private workspace collections in Uplink 0.14.9+ |
+| [Lovart.ai](lovart/manifest.json) | [Download](lovart/lovart.uplinkplugin) | Reviewed MCP image generation in Uplink 0.15.19+ |
 
 ## Update a plugin
 

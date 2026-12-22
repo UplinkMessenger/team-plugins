@@ -7,3 +7,5 @@ Install a team plugin from the [Uplink marketplace](https://uplinkmessenger.com/
 **[Plugin guide](https://uplinkmessenger.com/docs/plugins/)  ·  [Testing](https://uplinkmessenger.com/docs/plugin-testing/)  ·  [Update a package](CONTRIBUTING.md)**
 
 Browse the packages for [Drop](drop/drop.uplinkplugin), [Share Location](sharelocation/sharelocation.uplinkplugin), [Vault](vault/vault.uplinkplugin), [Power Typing](power-typing/power-typing.uplinkplugin) and [Personal Spaces](personal-spaces/personalspaces.uplinkplugin).
+
+[Lovart.ai](lovart/README.md) is prepared for marketplace review and requires Uplink 0.15.19 or newer.
