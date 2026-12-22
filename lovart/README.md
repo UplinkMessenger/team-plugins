@@ -16,7 +16,7 @@ Disconnect in plugin settings. To revoke a Codex grant, visit Connection Managem
 
 The manifest specifies Lovart’s HTTPS MCP endpoint, its authorization issuer, the public client identifier for the Codex CLI, the original Orbit cover and the Lovart logo. The host invokes Codex locally with a separate profile. It never uses that client ID for direct Uplink sign-in. There is no private key, direct sign-in client ID or embedded account token.
 
-Only the `mcp.images` permission is requested. The generation tool is `generate_image`. A job may be checked with `get_task_status` or `get_task`. Media downloads are restricted to the configured domain and its subdomains, without credentials. Review the complete public profile and assets before approving the exact package. The developer requested an exception to the branding rule for this listing.
+Only the `mcp.images` permission is requested. The generation tool is `generate_image`. A job may be checked with `get_task_status` or `get_task`. Media downloads are restricted to the configured domain and its subdomains, without credentials. Review the complete public profile and assets before approving the exact package. Uplink approved a branding exception for the Lovart.ai name and logo for this submission. Marketplace review is separate. Public listing is deferred.
 
 ## Verify
 
