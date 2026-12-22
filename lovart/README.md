@@ -14,6 +14,8 @@ Disconnect in plugin settings. To revoke a Codex grant, visit Connection Managem
 
 ## Review
 
+Attach the four PNGs in [screenshots](screenshots/) in filename order. The manifest records their SHA-256 hashes. These are captures of the plugin rendered with Uplink 0.15.19’s Flutter widgets. The composer uses a simulated connected session and unsent drafts. The account screen is signed out. No generated results or account details appear.
+
 The manifest specifies Lovart’s HTTPS MCP endpoint, its authorization issuer, the public client identifier for the Codex CLI, the original Orbit cover and the Lovart logo. The host invokes Codex locally with a separate profile. It never uses that client ID for direct Uplink sign-in. There is no private key, direct sign-in client ID or embedded account token.
 
 Only the `mcp.images` permission is requested. The generation tool is `generate_image`. A job may be checked with `get_task_status` or `get_task`. Media downloads are restricted to the configured domain and its subdomains, without credentials. Review the complete public profile and assets before approving the exact package. Uplink approved a branding exception for the Lovart.ai name and logo for this submission. Marketplace review is separate. Public listing is deferred.
