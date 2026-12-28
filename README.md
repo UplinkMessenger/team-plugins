@@ -6,4 +6,4 @@ Install a team plugin from the [Uplink marketplace](https://uplinkmessenger.com/
 
 **[Plugin guide](https://uplinkmessenger.com/docs/plugins/)  ·  [Testing](https://uplinkmessenger.com/docs/plugin-testing/)  ·  [Update a package](CONTRIBUTING.md)**
 
-Browse the packages for [Drop](drop/drop.uplinkplugin), [Share Location](sharelocation/sharelocation.uplinkplugin), [Vault](vault/vault.uplinkplugin), [Power Typing](power-typing/power-typing.uplinkplugin) and [Personal Spaces](personal-spaces/personalspaces.uplinkplugin).
+Browse the packages for [Torrents](torrents/torrents.uplinkplugin), [Drop](drop/drop.uplinkplugin), [Share Location](sharelocation/sharelocation.uplinkplugin), [Vault](vault/vault.uplinkplugin), [Power Typing](power-typing/power-typing.uplinkplugin) and [Personal Spaces](personal-spaces/personalspaces.uplinkplugin).
