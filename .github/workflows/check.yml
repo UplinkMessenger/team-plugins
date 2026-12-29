@@ -24,3 +24,8 @@ jobs:
       - run: dart analyze --fatal-infos
       - name: Validate all published manifests against their source
         run: dart run tool/build.dart --check
+      - name: Check streaming tools and their embedded logos
+        run: |
+          dart twitch/verify.dart
+          dart youtube-live/verify.dart
+          dart obs/verify.dart

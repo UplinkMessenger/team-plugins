@@ -11,6 +11,16 @@ Edit each plugin’s `manifest.json` here. The neighboring `.uplinkplugin` file 
 | [Power Typing](power-typing/manifest.json) | [Download](power-typing/power-typing.uplinkplugin) | Scoped composer effects |
 | [Personal Spaces](personal-spaces/manifest.json) | [Download](personal-spaces/personalspaces.uplinkplugin) | Private workspace collections in Uplink 0.14.9+ |
 
+## Streaming tools in development
+
+| Tool | Local package | Native connection |
+| --- | --- | --- |
+| [Twitch](twitch/README.md) | [Download](twitch/twitch.uplinkplugin) | One go-live announcement per stream and Space |
+| [YouTube Live](youtube-live/README.md) | [Download](youtube-live/youtubelive.uplinkplugin) | Private moderator queue for public viewer questions |
+| [OBS](obs/README.md) | [Download](obs/obs.uplinkplugin) | Local stream monitor and notification reminder |
+
+For these three tools, edit the plugin’s `generate.dart` and run it from the repository root to update the manifest and canonical package. Run the matching `verify.dart` after each change. Update the corresponding Uplink test fixture and reviewed program hash in the same change. See [verification](STREAMING.md) for local tests without credentials.
+
 ## Update a plugin
 
 1. Install Dart 3.11 or later and run `dart pub get --enforce-lockfile`.
