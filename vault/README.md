@@ -20,4 +20,4 @@ Use **Plugin settings → My submissions → Vault → Submit a new version** fr
 
 The manifest includes the PNG artwork. From the repository root run `dart run tool/build.dart` and `dart run tool/build.dart --check`.
 
-[Core feature review notes](https://github.com/UplinkMessenger/Uplink/blob/main/docs/vault.md)
+[Core feature review notes](https://github.com/UplinkMessenger/Uplink/blob/main/docs/app/vault.md)

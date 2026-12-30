@@ -6,6 +6,10 @@ Install a team plugin from the [Uplink marketplace](https://uplinkmessenger.com/
 
 **[Plugin guide](https://uplinkmessenger.com/docs/plugins/)  ·  [Testing](https://uplinkmessenger.com/docs/plugin-testing/)  ·  [Update a package](CONTRIBUTING.md)**
 
-Browse the packages for [Drop](drop/drop.uplinkplugin), [Share Location](sharelocation/sharelocation.uplinkplugin), [Vault](vault/vault.uplinkplugin), [Power Typing](power-typing/power-typing.uplinkplugin) and [Personal Spaces](personal-spaces/personalspaces.uplinkplugin).
+Browse the packages for [Torrents](torrents/torrents.uplinkplugin), [Drop](drop/drop.uplinkplugin), [Share Location](sharelocation/sharelocation.uplinkplugin), [Vault](vault/vault.uplinkplugin), [Power Typing](power-typing/power-typing.uplinkplugin) and [Personal Spaces](personal-spaces/personalspaces.uplinkplugin).
 
-[Lovart.ai](lovart/README.md) is prepared for marketplace review and requires Uplink 0.15.19 or newer.
+[Old School RuneScape](old-school-runescape/README.md) adds optional player tracking and encrypted level-up cards for a Circle Space. The updated plugin requires marketplace approval before installation in release builds.
+
+## Streaming plugins in development
+
+Try [Twitch](twitch/README.md) for go-live announcements, [YouTube Live](youtube-live/README.md) for moderator questions and [OBS](obs/README.md) for local stream status. Live connections run in Uplink. Each package also includes an offline tool. Follow the [streaming setup guide](STREAMING.md) to test them locally.

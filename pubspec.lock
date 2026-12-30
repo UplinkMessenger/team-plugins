@@ -94,8 +94,8 @@ packages:
     dependency: "direct main"
     description:
       path: "."
-      ref: "06b4facbd2011b36fc9f24b58080bf283fc4e698"
-      resolved-ref: "06b4facbd2011b36fc9f24b58080bf283fc4e698"
+      ref: HEAD
+      resolved-ref: "3c82d565c739132941e976824c47c999fef22140"
       url: "https://github.com/UplinkMessenger/plugin-kit.git"
     source: git
     version: "0.14.9"

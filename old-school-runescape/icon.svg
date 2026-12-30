@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 256 256" width="512" height="512" role="img" aria-labelledby="title">
+  <title id="title">Old School RuneScape</title>
+  <defs>
+    <linearGradient id="rock" x1=".23" x2=".71" y1="0" y2="1">
+      <stop stop-color="#f6f9fc"/><stop offset=".35" stop-color="#c6ced9"/><stop offset=".76" stop-color="#9aa3b2"/><stop offset="1" stop-color="#636875"/>
+    </linearGradient>
+    <linearGradient id="edge" x2=".25" y2="1">
+      <stop stop-color="#dce7ef"/><stop offset=".38" stop-color="#9da6b6"/><stop offset="1" stop-color="#3c4252"/>
+    </linearGradient>
+    <linearGradient id="velvet" x2=".18" y2="1">
+      <stop stop-color="#ff5b3e"/><stop offset=".17" stop-color="#d53526"/><stop offset=".64" stop-color="#9b1518"/><stop offset="1" stop-color="#6c111a"/>
+    </linearGradient>
+    <linearGradient id="gold" x2="0" y2="1">
+      <stop stop-color="#fffbd5"/><stop offset="1" stop-color="#ffcf68"/>
+    </linearGradient>
+    <path id="R" fill-rule="evenodd" d="M44 82Q46 74 60 71Q84 65 101 72Q112 76 112 90Q112 101 101 105L85 109Q100 115 117 122L108 134Q91 128 72 116L76 138L59 141L53 88L44 90ZM69 85L71 98Q90 93 96 86Q85 82 69 85Z"/>
+    <path id="S" d="M197 66L215 78Q190 88 180 101Q209 107 209 122Q209 138 172 141L151 130Q169 126 179 119Q154 107 156 94Q158 83 174 73Q185 66 197 66Z"/>
+    <!-- The banner lettering is drawn as outlines, without any installed fonts. -->
+    <path id="O" fill-rule="evenodd" d="M10 0C-3 0-4 26 10 26S24 0 10 0ZM8.8 3.1C14.5 1.5 17.6 22 11.5 22.9C5.9 24.2 2.8 4.3 8.8 3.1Z"/>
+    <path id="L" d="M0 .5H10L8 3V22C12 22 14 21 17 17L16 25.5H0L2 22.5V3Z"/>
+    <g id="word">
+      <use xlink:href="#O" transform="translate(33 169) rotate(5)"/>
+      <use xlink:href="#L" transform="translate(54 170) rotate(-1)"/>
+      <path transform="translate(73 170) rotate(-6)" fill-rule="evenodd" d="M0 .5H8Q20 .5 20 13Q20 25.5 8 25.5H0L2 23V3ZM8 3.5V22.5Q14 22 14 13Q14 4 8 3.5Z"/>
+      <path transform="translate(101 166) rotate(-8)" d="M16 0L16 7Q9 1 6 5Q4 7 11 11Q19 15 16 21Q14 27 1 26L0 19Q7 25 11 21Q13 19 6 15Q-2 11 1 5Q4-1 16 0Z"/>
+      <path transform="translate(120 163) rotate(-6)" d="M17 1L18 8Q13 2 9 4C3 6 6 26 15 21L19 17L18 24Q15 26 10 26C-3 25-5-1 12 0Z"/>
+      <path transform="translate(140 161) rotate(-4)" d="M0 .5H10L8 3V11H14V3L12 .5H22L20 3V23L22 25.5H12L14 23V15H8V23L10 25.5H0L2 23V3Z"/>
+      <use xlink:href="#O" transform="translate(164 160) rotate(1)"/>
+      <use xlink:href="#O" transform="translate(187 161) rotate(7)"/>
+      <use xlink:href="#L" transform="translate(210 165) rotate(12)"/>
+    </g>
+  </defs>
+  <g stroke-linejoin="round" transform="translate(0 4)">
+    <path d="M43 168Q20 132 27 89L31 77L31 70Q41 31 80 30L102 32L109 36L116 36Q135 44 128 68Q122 89 136 153L105 178Z" fill="url(#edge)" stroke="#090b10" stroke-width="5"/>
+    <path d="M130 147L121 83Q120 49 151 35Q176 23 202 34Q227 43 229 84L226 93L230 99L231 127Q230 159 208 166Z" fill="url(#edge)" stroke="#090b10" stroke-width="5"/>
+    <path fill="url(#rock)" d="M49 161L38 139L32 106L40 67L49 52L67 40L85 36L106 38L120 45L124 56L117 83L120 117L127 150Z"/>
+    <path fill="url(#rock)" d="M135 146L127 85L131 65L142 48L164 36L182 34L202 40L217 59L220 88L224 123L214 151L204 161Z"/>
+    <path fill="#f7faff" d="M39 74L44 53L59 39L75 34L101 36L75 42L62 50L57 59L52 56ZM132 68L141 48L161 35L180 32L197 36L176 38L156 49L148 57L143 55Z"/>
+    <path fill="#8c98a9" d="M119 47L116 60L108 68L117 66L124 55ZM197 38L216 61L219 86L213 69L203 61L203 54ZM35 122L46 110L42 125L46 144ZM222 105L214 121L216 140L224 126Z"/>
+    <path fill="#657283" d="M32 76L46 70L57 72L45 73ZM72 33L78 48L90 52L75 50L71 43L63 45L70 40ZM116 111L109 115L103 112L111 112L117 105ZM211 53L197 52L188 60L194 50L206 47ZM126 76L132 89L145 93L151 89L144 96L129 92ZM217 140L205 135L195 145L204 132Z"/>
+    <path d="M48 59L54 58L61 62L73 60M80 148L86 142L96 145L103 140M141 80L146 72L152 73L162 61M187 93L199 88L208 92" stroke="#eff2f4" stroke-width="1.6" fill="none" opacity=".72"/>
+    <g fill="#e3eaf5" stroke="#e3eaf5" stroke-width="2" transform="translate(0 2)"><use xlink:href="#R"/><use xlink:href="#S"/></g>
+    <g fill="#16151c" stroke="#626876" stroke-width="2" transform="translate(0 -1)"><use xlink:href="#R"/><use xlink:href="#S"/></g>
+    <g fill="#09080d"><use xlink:href="#R"/><use xlink:href="#S"/></g>
+    <path fill="#670f17" stroke="#1b0a0b" stroke-width="3" d="M17 168L4 170L12 190L6 212L50 207L50 177ZM231 170L253 179L244 195L249 219L211 205Z"/>
+    <path fill="url(#velvet)" stroke="#180b0e" stroke-width="4" d="M18 153L27 154L32 159L34 154Q76 158 122 148L144 145L149 150L152 145Q206 141 239 159L234 210Q211 195 168 197L161 201L156 198Q77 212 42 208L36 204L30 207L17 204Z"/>
+    <path d="M20 155L26 156M36 156Q74 160 122 150L143 147M154 147Q205 143 237 160" stroke="#ff9b65" stroke-width="2.5" fill="none"/>
+    <path d="M18 202L30 205M43 206Q85 210 156 196M169 195Q210 193 233 207" stroke="#eb9376" stroke-width="1.8" fill="none"/>
+    <use xlink:href="#word" transform="translate(.5 2)" stroke="#410e0c" stroke-width="2.5" fill="#390f09"/>
+    <use xlink:href="#word" fill="url(#gold)"/>
+  </g>
+</svg>
